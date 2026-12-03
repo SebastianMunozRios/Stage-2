@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: sans-serif;
+  background-color: rgb(226, 226, 226);
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  padding: 0 24px;
+  height: 60px; 
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand { 
+  font-weight: 700; 
+  white-space: nowrap;
+  color: #333;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-box input {
+  padding: 7px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 220px;
+}
+
+.btn-connexion {
+  padding: 7px 16px;
+  background: #000000;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+#bouton {
+  font-size: 30px;
+  cursor: pointer;
+  color: #000000;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar {
+  height: 100vh;
+  width: 250px;
+  position: fixed;
+  z-index: 2000;
+  top: 0;
+  left: -260px; 
+  background-color: #ffffff;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  transition: 0.4s ease-in-out;
+  padding-top: 60px;
+}
+
+#check:checked ~ .sidebar {
+  left: 0;
+}
+
+.sidebar h3 {
+  padding: 10px 25px;
+  color: #2d5a27;
+  border-bottom: 1px solid #eee;
+}
+
+.sidebar a {
+  padding: 15px 25px;
+  text-decoration: none;
+  color: #555;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background-color: #f4f7f4;
+  padding-left: 35px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 30px;
+  cursor: pointer;
+  color: #999;
+}
+
+#nav-panier-btn {
+  transition: transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#nav-panier-btn:hover {
+  transform: scale(1.15);
+}

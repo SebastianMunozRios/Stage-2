@@ -1,0 +1,514 @@
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: #f4f4f6;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1; /* Pousse le footer vers le bas */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.simple-footer {
+  background: #f8f8f8;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+  font-family: sans-serif;
+  color: #666;
+  font-size: 14px;
+}
+
+
+.hero-section {
+  flex: 1; /* C'EST CETTE LIGNE MAGIQUE : elle pousse le footer tout en bas */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 60px auto; /* Espace sous la navbar */
+  padding: 0 40px;
+  gap: 50px;
+  animation: fadeIn 0.6s ease-out; /* Animation d'apparition douce */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+    /* --- PARTIE GAUCHE : TEXTE --- */
+.hero-text {
+  flex: 1;
+  text-align: left;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #111;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #116318; /* Rouge accent pour "Exotique" */
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 35px;
+  max-width: 500px;
+}
+
+.btn-shop {
+  display: inline-block;
+  background: #000000;
+  color: #ffffff;
+  padding: 16px 35px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+  letter-spacing: 0.5px;
+}
+
+.btn-shop:hover {
+  background: #222222;
+  transform: translateY(-2px); /* Léger effet de levée au survol */
+}
+
+
+
+
+
+
+
+
+/* --- PARTIE DROITE : IMAGE --- */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px; /* Bords arrondis pour l'image */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08); /* Ombre portée douce et profonde */
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+
+
+
+/* --- RESPONSIVE : ADAPTATION MOBILE --- */
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column-reverse; /* Texte en dessous sur mobile */
+    text-align: center;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-text p {
+    margin: 0 auto 30px;
+
+  }
+}
+
+
+
+
+
+.hero-carousel {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+      border: 1px solid rgba(0,0,0,0.03);
+    }
+
+    .carousel-container {
+      display: flex;
+      transition: transform 0.5s ease-in-out; /* Animation fluide de glissement */
+      width: 100%;
+    }
+
+    .carousel-slide {
+      min-width: 100%;
+      box-sizing: border-box;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Points indicateurs du bas */
+    .carousel-dots {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+      z-index: 10;
+    }
+
+    .carousel-dot {
+      width: 10px;
+      height: 10px;
+      background-color: rgba(255, 255, 255, 0.5);
+      border-radius: 50%;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .carousel-dot.active {
+      background-color: #fff;
+    }
+
+    @media (max-width: 900px) {
+      .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+      .hero-text { text-align: center; }
+      .hero-text h1 { font-size: 2.2rem; }
+      .hero-text p { margin: 0 auto 30px; }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*mapppp*/
+
+/* --- STYLES CARTE HORIZONTALE ET DESIGN ÉPURÉ --- */
+  .map-section-horizontal {
+    width: 100%;
+    max-width: 1200px; /* Aligné sur la largeur de ton carrousel et de ta navbar */
+    margin: 100px auto 120px auto; /* Laisse respirer le bas de la page */
+    padding: 0 40px;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  /* TEXTE CENTRÉ AU-DESSUS */
+  .map-header-clean {
+    text-align: center;
+    margin-bottom: 45px;
+  }
+
+  .map-sub {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #a91d22; /* Ton accent rouge signature */
+    letter-spacing: 3px;
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .map-header-clean h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111111;
+    letter-spacing: 1px;
+    margin: 0 0 12px 0;
+  }
+
+  .map-addr {
+    font-size: 0.95rem;
+    color: #666666;
+    letter-spacing: 0.5px;
+    margin: 0;
+  }
+
+  /* BLOC PANORAMIQUE */
+  .map-panoramic-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .map-panoramic-frame {
+    width: 100%;
+    height: 350px; /* Hauteur réduite pour accentuer l'effet horizontal/panoramique */
+    border-radius: 12px; /* Coins légèrement adoucis très clean */
+    overflow: hidden;
+    background-color: #f5f5f7;
+    border: 1px solid #e5e5e7;
+    
+    /* Filtre de gris mat haut de gamme */
+    filter: grayscale(100%) contrast(92%) brightness(98%);
+    transition: filter 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* La carte s'éclaire subtilement si survolée */
+  .map-panoramic-frame:hover {
+    filter: grayscale(40%) contrast(100%) brightness(100%);
+  }
+
+  .map-panoramic-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  /* BOUTON TEXTUEL CHIC */
+  .map-action-clean {
+    margin-top: 25px;
+  }
+
+  .btn-link-clean {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #111111;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: color 0.2s ease;
+  }
+
+  .btn-link-clean svg {
+    transition: transform 0.2s ease;
+  }
+
+  .btn-link-clean:hover {
+    color: #227017;
+  }
+
+  .btn-link-clean:hover svg {
+    transform: translateX(4px); /* Flèche qui glisse vers la droite */
+  }
+
+  /* AJUSTEMENTS POUR ÉCRANS MOBILES */
+  @media (max-width: 768px) {
+    .map-section-horizontal {
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    .map-header-clean h2 {
+      font-size: 1.6rem;
+    }
+    .map-panoramic-frame {
+      height: 240px; /* Plus adapté aux petits écrans */
+    }
+  }
+
+
+
+  /* --- SECTION SECTIONS TYPE SERVICES (STYLE UBER) --- */
+.services-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 40px;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Style général d'une ligne */
+.service-row {
+  display: block; /* Sécurité pour WeasyPrint/vieux navigateurs */
+}
+
+/* Simulation de Flexbox via display: table pour une compatibilité maximale */
+.service-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 100px; /* Espace important entre les deux blocs */
+  table-layout: fixed;
+}
+
+.service-media, .service-info {
+  display: table-cell;
+  vertical-align: middle;
+  width: 50%;
+}
+
+/* Espacements intérieurs pour détacher le texte des images */
+.service-row:not(.reverse) .service-info {
+  padding-left: 60px;
+}
+
+.service-row.reverse .service-info {
+  padding-right: 60px;
+}
+
+/* Style des images */
+.service-media img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px; /* Coins arrondis épurés */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Ombre légère très chic */
+  display: block;
+}
+
+/* Typographies */
+.service-info h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111111;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+.service-info p {
+  font-size: 1.05rem;
+  color: #555555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Boutons et Actions */
+.service-actions {
+  display: block;
+}
+
+.btn-dark {
+  display: inline-block;
+  background: #000000;
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+  margin-bottom: 15px;
+}
+
+.btn-dark:hover {
+  background: #222222;
+}
+
+.login-prompt {
+  font-size: 0.85rem;
+  color: #666666;
+  margin-top: 10px;
+}
+
+.login-prompt a {
+  color: #111111;
+  text-decoration: underline;
+}
+
+/* Lien discret "Découvrez nos solutions" */
+.btn-link-discover {
+  display: inline-block;
+  color: #111111;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-left: 20px;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+  vertical-align: middle;
+  line-height: 45px; /* Aligné sur la hauteur du bouton */
+}
+
+.btn-link-discover:hover {
+  border-color: #111111;
+}
+
+
+/* --- RESPONSIVE MOBILE --- */
+@media (max-width: 900px) {
+  .services-container {
+    padding: 0 20px;
+    margin: 50px auto;
+  }
+
+  .service-row, .service-row.reverse {
+    display: flex;
+    flex-direction: column; /* Transforme le tableau en colonne */
+    margin-bottom: 60px;
+  }
+
+  .service-media, .service-info {
+    display: block;
+    width: 100%;
+    padding: 0 !important; /* Reset des paddings gauche/droite */
+  }
+
+  .service-media {
+    margin-bottom: 25px; /* L'image se place au-dessus et crée un espace */
+  }
+
+  .service-info {
+    text-align: center; /* Centre le texte sur mobile */
+  }
+
+  .service-info h2 {
+    font-size: 1.7rem;
+  }
+
+  .btn-link-discover {
+    display: block;
+    margin-left: 0;
+    margin-top: 10px;
+    line-height: normal;
+  }
+}
+
+
+/* Le footer reste simple, stylisé et calé en bas */
+.simple-footer {
+  background: #f8f8f8;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+  font-family: sans-serif;
+  color: #666;
+  font-size: 14px;
+}
+
+
+
