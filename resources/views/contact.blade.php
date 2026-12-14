@@ -200,7 +200,7 @@
 
         // Envoi via le service existant de votre site
         // ⚠️ Remplacer 'VOTRE_TEMPLATE_ID_CONTACT' par l'ID fourni par votre tableau EmailJS
-        emailjs.send('service_w6bsfx8', 'template_zgqyupi', templateParams)
+        emailjs.send('service_ydm49xh', 'template_wmczss1', templateParams)
             .then(function(response) {
                 console.log('SUCCESS!', response.status, response.text);
                 alert("Votre message a été transmis avec succès à notre équipe !");
