@@ -15,7 +15,7 @@
     <script type="text/javascript">
         (function(){
             // Initialisation avec votre clé publique EmailJS existante
-            emailjs.init("iQB_E8igYHTOzY3d1");
+            emailjs.init("SKSfHPnebCf9FbxQD");
         })();
     </script>
 

@@ -11,7 +11,7 @@
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
     <script type="text/javascript">
        // ⚠️ METTEZ ICI VOS 3 IDENTIFIANTS EMAILJS
-       const EMAILJS_PUBLIC_KEY  = "O2Ur0WZEA6-w8dO1i";   // Account
+       const EMAILJS_PUBLIC_KEY  = "SKSfHPnebCf9FbxQD";   // Account
        const EMAILJS_SERVICE_ID  = "service_ydm49xh";   // Email Services
        const EMAILJS_TEMPLATE_ID = "template_3f18zai";  // Email Templates > Settings
     </script>
