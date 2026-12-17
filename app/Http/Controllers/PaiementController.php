@@ -56,7 +56,7 @@ class PaiementController extends Controller
 
             $session = $this->stripe()->checkout->sessions->create([
                 'mode' => 'payment',
-                'payment_method_types' => ['card'],
+                'allowed_payment_method_types' => ['card'],
                 'customer_email' => $email,
                 'line_items' => $lignes,
                 'metadata' => ['order_id' => $commande, 'client_name' => $nom, 'client_email' => $email,
